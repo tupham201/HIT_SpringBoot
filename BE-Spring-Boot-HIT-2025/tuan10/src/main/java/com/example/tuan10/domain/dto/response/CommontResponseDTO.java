@@ -1,0 +1,18 @@
+package com.example.tuan10.domain.dto.response;
+
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+@Getter
+@Setter
+@AllArgsConstructor
+@NoArgsConstructor
+
+public class CommontResponseDTO {
+
+    private Boolean status;
+    private String message;
+
+}
